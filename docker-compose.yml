@@ -1,0 +1,12 @@
+services:
+  datamind:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["datamind_data:/data"]
+    environment:
+      DATAMIND_AUTH: "1"            # enable login + role-based access
+      DATAMIND_SECRET: "change-me"  # token signing key
+      DATAMIND_SCHEDULER: "1"       # run scheduled quality checks
+      # GEMINI_API_KEY / OPENAI_API_KEY optional: LLMs only explain proposals, and only metadata (no PII samples) is sent
+volumes:
+  datamind_data:

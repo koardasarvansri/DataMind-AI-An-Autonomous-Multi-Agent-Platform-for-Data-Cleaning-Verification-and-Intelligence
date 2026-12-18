@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data_store/*
+!data_store/.gitkeep
+node_modules/
+.pytest_cache/
+output/*
+!output/.gitkeep
